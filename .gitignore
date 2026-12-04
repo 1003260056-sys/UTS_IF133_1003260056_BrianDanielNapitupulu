@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# IDE & Editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# SQLite temporary files (uncomment *.db if you do not want to commit inventory.db)
+*.db-shm
+*.db-wal
+# *.db
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
